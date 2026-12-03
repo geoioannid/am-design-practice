@@ -1,26 +1,29 @@
 ---
 title: Bedside table 01
 category: Furniture
+featured: false
 order: 40
-cover: /uploads/bedside-table-01-built.webp
+cover: /uploads/bedsidetable edited_01.webp
+model: ''
+modelAlt: ''
+modelOrbit: ''
 location: Greece
-year: 2025
+year: '2026'
 status: Built
-description: >-
-  A piece of furniture designed in dialogue with the space around it. Working
-  with wood to create tailor-made pieces is always rewarding.
+client: ''
+description: A bedside table designed as a quiet companion. Simple in form, yet thoughtful in function, it is intended to blend naturally in different surroundings. This design has a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 blocks:
   - type: text
     subtitle: Concept
     title: More than just lines
-    text: |
+    text: |-
       Handcrafted furniture reflects the idea that design is more than just lines. It is a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 
       Two solid oak panels and a single drawer box: the drawer is the only element that runs across the piece.
   - type: images
     images:
-      - image: /uploads/bedside-table-01-drawing.webp
-        caption: Elevation drawing
-      - image: /uploads/bedside-table-01-built.webp
-        caption: The finished table in oak
+      - image: /uploads/bedsidetable_edited_02.webp
+        caption: top view
+      - image: /uploads/desidetable edited_03.webp
+        caption: detailed view
 ---
