@@ -1,5 +1,5 @@
 ---
-title: Office desk 01
+title: Gioia
 category: Furniture
 featured: false
 order: 30
