@@ -2,7 +2,7 @@
 title: Sideboard 01
 category: Furniture
 featured: false
-order: 20
+order: 40
 cover: /uploads/Buffet edited_05.webp
 model: ''
 modelAlt: ''
