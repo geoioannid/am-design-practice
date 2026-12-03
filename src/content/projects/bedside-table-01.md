@@ -1,5 +1,5 @@
 ---
-title: Bedside table 01
+title: PLAI-plai
 category: Furniture
 featured: false
 order: 40
