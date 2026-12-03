@@ -2,7 +2,7 @@
 title: PLAI-plai
 category: Furniture
 featured: false
-order: 40
+order: 20
 cover: /uploads/bedsidetable edited_04.webp
 model: ''
 modelAlt: ''
