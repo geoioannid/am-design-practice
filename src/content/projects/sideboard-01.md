@@ -20,4 +20,10 @@ blocks:
       Three flush doors sit inside a slim frame. The side panels drop past the carcass to the floor, so the sideboard reads as a single piece rather than a box on legs.
 
       The vertical pulls are cut into the doors, so the front stays flat.
+  - type: images
+    images:
+      - image: /uploads/Buffet edited_03.webp
+        caption: detailed view
+      - image: /uploads/Buffet edited_02.webp
+        caption: detailed view
 ---
