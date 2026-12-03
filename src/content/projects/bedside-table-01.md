@@ -3,13 +3,13 @@ title: PLAI-plai
 category: Furniture
 featured: false
 order: 40
-cover: /uploads/bedsidetable edited_01.webp
+cover: /uploads/bedsidetable edited_04.webp
 model: ''
 modelAlt: ''
 modelOrbit: ''
 location: Greece
 year: '2026'
-status: Built
+status: complete
 client: ''
 description: A bedside table designed as a quiet companion. Simple in form, yet thoughtful in function, it is intended to blend naturally in different surroundings. This design has a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 blocks:
