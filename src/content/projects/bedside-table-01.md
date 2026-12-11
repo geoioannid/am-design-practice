@@ -22,6 +22,8 @@ blocks:
       Two solid oak panels and a single drawer box: the drawer is the only element that runs across the piece.
   - type: images
     images:
+      - image: /uploads/bedsidetable edited_04.webp
+        caption: front view
       - image: /uploads/bedsidetable_edited_02.webp
         caption: top view
       - image: /uploads/desidetable edited_03.webp
