@@ -22,6 +22,10 @@ blocks:
       The vertical pulls are cut into the doors, so the front stays flat.
   - type: images
     images:
+      - image: /uploads/Buffet edited_05.webp
+        caption: TEST 1
+      - image: /uploads/enhanced_7e2e5599-90c8-46be-8e21-12ad4afb2eb3-edit-enhance.webp
+        caption: TEST2
       - image: /uploads/Buffet edited_03.webp
         caption: detailed view
       - image: /uploads/Buffet edited_02.webp
