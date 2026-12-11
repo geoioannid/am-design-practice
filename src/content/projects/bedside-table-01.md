@@ -6,7 +6,7 @@ order: 20
 cover: /uploads/bedsidetable edited_04.webp
 model: /uploads/FP_P06_for web(2).glb
 modelAlt: oak bedside table
-modelOrbit: 27deg 73deg 1.34m
+modelOrbit: 35deg 74deg 1.34m
 location: Greece
 year: '2026'
 status: complete
