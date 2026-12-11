@@ -15,11 +15,12 @@ description: A bedside table designed as a quiet companion. Simple in form, yet 
 blocks:
   - type: text
     subtitle: more about this object
-    title: More than just lines
+    title: The starting point
     text: |-
+      of this piece was the need to complete a bedroom set that already existed in the space. 
       Handcrafted furniture reflects the idea that design is more than just lines. It is a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 
-      Two solid oak panels and a single drawer box: the drawer is the only element that runs across the piece.
+      Handcrafted from solid oak planks and melamine.
   - type: images
     images:
       - image: /uploads/bedsidetable edited_04.webp
