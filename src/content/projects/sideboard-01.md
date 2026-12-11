@@ -1,5 +1,5 @@
 ---
-title: Sideboard 01
+title: sideboard 01
 category: Furniture
 featured: false
 order: 40
