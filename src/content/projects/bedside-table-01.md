@@ -4,8 +4,8 @@ category: Furniture
 featured: false
 order: 20
 cover: /uploads/bedsidetable edited_04.webp
-model: ''
-modelAlt: ''
+model: /uploads/bedside table 01.glb
+modelAlt: oak bedside table
 modelOrbit: ''
 location: Greece
 year: '2026'
