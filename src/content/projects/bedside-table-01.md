@@ -15,9 +15,9 @@ description: A bedside table designed as a quiet companion. Simple in form, yet 
 blocks:
   - type: text
     subtitle: more about this object
-    title: The starting point
+    title: ''
     text: |-
-      of this piece was the need to complete a bedroom set that already existed in the space. 
+      The starting point of this piece was the need to complete a bedroom set that already existed in the space. 
       Handcrafted furniture reflects the idea that design is more than just lines. It is a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 
       Handcrafted from solid oak planks and melamine.
