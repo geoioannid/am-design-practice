@@ -14,7 +14,7 @@ client: ''
 description: A bedside table designed as a quiet companion. Simple in form, yet thoughtful in function, it is intended to blend naturally in different surroundings. This design has a clear intention, shaped by careful design decisions and a deep respect for the material itself.
 blocks:
   - type: text
-    subtitle: Concept
+    subtitle: more about this object
     title: More than just lines
     text: |-
       Handcrafted furniture reflects the idea that design is more than just lines. It is a clear intention, shaped by careful design decisions and a deep respect for the material itself.
