@@ -1,5 +1,5 @@
 ---
-title: Gioia
+title: showroom desk 01
 category: Furniture
 featured: false
 order: 30
