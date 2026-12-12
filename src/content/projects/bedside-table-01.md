@@ -18,6 +18,7 @@ blocks:
     title: ''
     text: |-
       This item is designed and manufactured in Greece. Handcrafted from solid oak planks for the exterior and melamine for the drawer. Comes in 2 sizes, maintaining the same proportions. The finish is intended to enhance the natural color without adding a different tone. 
+
       Customization in size and finish may be available upon request.
   - type: images
     images:
