@@ -3,7 +3,7 @@ title: bedside table 01
 category: Furniture
 featured: false
 order: 20
-cover: /uploads/images for export.001.webp
+cover: /uploads/images for export.001-1.webp
 model: /uploads/bedside table 01_web.glb
 modelAlt: bedside table 01
 modelOrbit: -36deg 69deg 1.33m
@@ -22,10 +22,12 @@ blocks:
       Customization in size and finish may be available upon request.
   - type: images
     images:
-      - image: /uploads/images for export.001.webp
+      - image: /uploads/images for export.001-1.webp
         caption: front view
-      - image: /uploads/images for export.001.webp
+      - image: /uploads/images for export.002.webp
         caption: top view
-      - image: /uploads/desidetable edited_03.webp
+      - image: /uploads/images for export.003.webp
+        caption: detailed view
+      - image: /uploads/images for export.004.webp
         caption: detailed view
 ---
