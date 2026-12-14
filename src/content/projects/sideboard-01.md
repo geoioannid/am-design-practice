@@ -24,7 +24,7 @@ blocks:
     images:
       - image: /uploads/images for export.001-2.webp
         caption: front view
-      - image: /uploads/images for export.002-1.webp
+      - image: /uploads/images for export.002-2.webp
         caption: front view
       - image: /uploads/images for export.003-1.webp
         caption: detailed view
