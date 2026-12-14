@@ -4,9 +4,9 @@ category: Furniture
 featured: false
 order: 40
 cover: /uploads/Buffet edited_05.webp
-model: ''
-modelAlt: ''
-modelOrbit: ''
+model: /uploads/sideboard 01_web.glb
+modelAlt: sideboard 01
+modelOrbit: -38deg 66deg 3.24m
 location: Greece
 year: '2025'
 status: complete
