@@ -3,7 +3,7 @@ title: bedside table 01
 category: Furniture
 featured: false
 order: 20
-cover: /uploads/bedsidetable edited_04.webp
+cover: /uploads/images for export.001.webp
 model: /uploads/FP_P06_for web(3).glb
 modelAlt: oak bedside table
 modelOrbit: 34deg 76deg 1.33m
@@ -22,9 +22,9 @@ blocks:
       Customization in size and finish may be available upon request.
   - type: images
     images:
-      - image: /uploads/bedsidetable edited_04.webp
+      - image: /uploads/images for export.001.webp
         caption: front view
-      - image: /uploads/bedsidetable_edited_02.webp
+      - image: /uploads/images for export.001.webp
         caption: top view
       - image: /uploads/desidetable edited_03.webp
         caption: detailed view
