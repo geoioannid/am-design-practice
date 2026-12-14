@@ -4,9 +4,9 @@ category: Furniture
 featured: false
 order: 20
 cover: /uploads/images for export.001.webp
-model: /uploads/FP_P06_for web(3).glb
-modelAlt: oak bedside table
-modelOrbit: 34deg 76deg 1.33m
+model: /uploads/bedside table 01_web.glb
+modelAlt: bedside table 01
+modelOrbit: -36deg 69deg 1.33m
 location: Greece
 year: '2026'
 status: complete
