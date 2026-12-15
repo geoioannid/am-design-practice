@@ -4,9 +4,9 @@ category: Furniture
 featured: false
 order: 40
 cover: /uploads/images for export.001-3.webp
-model: /uploads/sideboard 01_web02.glb
+model: /uploads/sideboard 01_web.3dm.rhl.glb
 modelAlt: sideboard 01
-modelOrbit: -38deg 66deg 3.24m
+modelOrbit: -36deg 90deg 3.23m
 location: Greece
 year: '2025'
 status: complete
