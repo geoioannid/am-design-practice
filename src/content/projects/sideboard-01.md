@@ -3,7 +3,7 @@ title: sideboard 01
 category: Furniture
 featured: false
 order: 40
-cover: /uploads/images for export.001-3.webp
+cover: /uploads/images (size 45).001.webp
 model: /uploads/sideboard 01_web.3dm.rhl.glb
 modelAlt: sideboard 01
 modelOrbit: -36deg 90deg 3.23m
@@ -22,7 +22,7 @@ blocks:
       The vertical pulls are cut into the doors, so the front stays flat.
   - type: images
     images:
-      - image: /uploads/images for export.001-3.webp
+      - image: /uploads/images (size 45).001.webp
         caption: front view
       - image: /uploads/images for export.002-2.webp
         caption: front view
