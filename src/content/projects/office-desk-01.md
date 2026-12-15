@@ -14,8 +14,8 @@ client: ''
 description: A desk as a statement for wood as a material. Α unique bespoke piece that explores the possibilities and beauty of raw materials. It is not designed to become a bestseller, but to stand out throughout its uniqueness. A wooden custom piece is always a way to celebrate the material and push its possibilities to the limits.
 blocks:
   - type: text
-    subtitle: Making
-    title: The rewarding sounds of the making process
+    subtitle: more about this item
+    title: ''
     text: The desk is built from solid olive wood. The edges follow the grain, and the frame is kept simple so the material can be seen.
   - type: images
     images:
