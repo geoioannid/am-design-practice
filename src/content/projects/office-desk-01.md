@@ -3,7 +3,7 @@ title: showroom desk 01
 category: Furniture
 featured: false
 order: 30
-cover: /uploads/showroom edited_01.webp
+cover: /uploads/showroom table 01/images (size 45).001.webp
 model: ''
 modelAlt: ''
 modelOrbit: ''
@@ -19,8 +19,12 @@ blocks:
     text: The desk is built from solid olive wood. The edges follow the grain, and the frame is kept simple so the material can be seen.
   - type: images
     images:
-      - image: /uploads/showroom edited_02.webp
+      - image: /uploads/showroom table 01/images (size 45).001.webp
+        caption: front view
+      - image: /uploads/showroom table 01/images (size 45).002.webp
+        caption: front view
+      - image: /uploads/showroom table 01/images (size 45).003.webp
         caption: detailed view
-      - image: /uploads/showroom edited_03.webp
+      - image: /uploads/showroom table 01/images (size 45).004.webp
         caption: detailed view
 ---
