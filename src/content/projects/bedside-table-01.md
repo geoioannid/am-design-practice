@@ -4,7 +4,7 @@ category: Furniture
 featured: false
 order: 20
 cover: /uploads/images for export.001-1.webp
-model: /uploads/bedside table 01_web.glb
+model: /uploads/bedside table 01/bedside table 01_web.glb
 modelAlt: bedside table 01
 modelOrbit: -36deg 69deg 1.33m
 location: Greece
