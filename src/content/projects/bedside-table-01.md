@@ -6,7 +6,7 @@ order: 20
 cover: /uploads/images for export.001-1.webp
 model: /uploads/bedside table 01/bedside table 01_web.glb
 modelAlt: bedside table 01
-modelOrbit: -36deg 69deg 1.33m
+modelOrbit: -35deg 89deg 1.33m
 location: Greece
 year: '2026'
 status: complete
