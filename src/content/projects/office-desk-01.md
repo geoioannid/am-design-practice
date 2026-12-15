@@ -4,9 +4,9 @@ category: Furniture
 featured: false
 order: 30
 cover: /uploads/showroom table 01/images (size 45).001.webp
-model: ''
-modelAlt: ''
-modelOrbit: ''
+model: /uploads/showroom table 01/showroom table 01_web.glb
+modelAlt: showroom desk 01
+modelOrbit: 50deg 90deg 3.18m
 location: Greece
 year: '2025'
 status: complete
