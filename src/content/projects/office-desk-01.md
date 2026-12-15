@@ -16,7 +16,10 @@ blocks:
   - type: text
     subtitle: more about this item
     title: ''
-    text: The desk is built from solid olive wood. The edges follow the grain, and the frame is kept simple so the material can be seen.
+    text: |-
+      This item is designed and manufactured in Greece. Handcrafted from solid oak and olive tree wood. The finish is intended to enhance the natural color without adding a different tone. 
+
+      Customization in dimensions and finishes may be available upon request, subject to material availability.
   - type: images
     images:
       - image: /uploads/showroom table 01/images (size 45).001.webp
