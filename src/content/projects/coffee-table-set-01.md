@@ -15,7 +15,7 @@ description: A coffee table set of one table and two stools, designed for user a
 blocks:
   - type: text
     subtitle: more about this item
-    title: stay curious
+    title: ''
     text: This item is designed and manufactured in Greece. Handcrafted from plywood and simple connectors, for easy user assembly.
   - type: images
     images:
