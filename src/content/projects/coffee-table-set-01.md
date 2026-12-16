@@ -25,7 +25,7 @@ blocks:
         caption: on-site assembly
       - image: /uploads/coffee table set 01/images (size 45).003.webp
         caption: on-site
-      - image: /uploads/coffee table set 01/images (size 45).005.webp
+      - image: /uploads/coffee table set 01/images (size 45).004.webp
         caption: detailed view
       - image: /uploads/coffee table set 01/images (size 45).006.webp
         caption: detailed view
