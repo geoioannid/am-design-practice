@@ -1,8 +1,8 @@
 ---
 title: Timber factory showroom
 category: Interior
-featured: true
-order: 10
+featured: false
+order: 60
 cover: /uploads/IMG_8478.webp
 model: ''
 modelAlt: ''
