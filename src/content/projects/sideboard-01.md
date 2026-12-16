@@ -11,15 +11,17 @@ location: Greece
 year: '2025'
 status: complete
 client: ''
-description: Something special can be created when you pay attention to the unseen. A bespoke three-door sideboard, designed and crafted in Greece.
+description: |-
+  Storage is often designed to disappear, concealed behind the desire for clean, uncluttered spaces. This item turns this idea upside down, transforming storage into something meant to be seen, rather than hidden. 
+  Designed to complete a dining set defined by strong wooden elements, it brings both functionality and character to the space.
 blocks:
   - type: text
-    subtitle: Design
-    title: A frame around the doors
+    subtitle: more about this item
+    title: ''
     text: |-
-      Three flush doors sit inside a slim frame. The side panels drop past the carcass to the floor, so the sideboard reads as a single piece rather than a box on legs.
+      This item is designed and manufactured in Greece. Handcrafted from solid oak and veneered mdf. 
 
-      The vertical pulls are cut into the doors, so the front stays flat.
+      Customization in dimensions and finishes may be available upon request, subject to material availability.
   - type: images
     images:
       - image: /uploads/images (size 45).001.webp
