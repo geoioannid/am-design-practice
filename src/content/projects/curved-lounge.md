@@ -26,8 +26,8 @@ blocks:
         caption: top view_render
       - image: /uploads/estia/images (size 45).002.webp
         caption: top view_render
-      - image: /uploads/estia/images (size 45).003.webp
-        caption: perspective view_render
       - image: /uploads/estia/images (size 45).004.webp
         caption: detailed view_render
+      - image: /uploads/estia/images (size 45).003.webp
+        caption: perspective view_render
 ---
