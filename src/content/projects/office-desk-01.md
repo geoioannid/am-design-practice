@@ -30,4 +30,8 @@ blocks:
         caption: detailed view
       - image: /uploads/showroom table 01/images (size 45).004.webp
         caption: detailed view
+      - image: /uploads/showroom table 01/images (size 45).005.webp
+        caption: in production line
+      - image: /uploads/showroom table 01/images (size 45).006.webp
+        caption: in production line
 ---
