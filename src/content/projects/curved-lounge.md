@@ -5,21 +5,21 @@ featured: true
 order: 70
 cover: /uploads/estia/images (size 45).001.webp
 model: ''
-modelAlt: Upholstered lounge chair with a curved seat and dark wooden legs
+modelAlt: ''
 modelOrbit: ''
 location: Milano
 year: '2023'
 status: academic work
 client: ''
 description: |-
-  Looking back at one of the projects from my academic years. It's always rewarding to look back at the beginning and to celebrate where the creative journey began.
+  Estia is a modular sofa system for indoor and outdoor use, able to be placed in public as well as private spaces. Modularity is a design method that provides the market with multiple solutions. It maximizes the possibilities for one‬ specific design solution and minimizes the complexity of construction. 
 
-  The 3D model on this page is a stand-in sample (Khronos glTF "SheenChair", CC0) that shows how a project can open with an interactive object instead of a photograph.
+  This academic work explores the possibilities of the design process, by challenging creative thinking through an investigation of market needs, limitations and opportunities.
 blocks:
   - type: text
-    subtitle: Study
-    title: A continuous seat
-    text: A modular lounge seat that follows a single curve. Upholstered segments sit inside a dark, thin shell, with armrests that also work as side tables.
+    subtitle: more about this item
+    title: ''
+    text: The complete family of products is a group of 8 items. From a single armchair, to a large sofa, every single configuration can be adjusted by moving and connecting different elements of the same family. Backrest is possible to be removed, or not chosen at all.In addition there are tables and armrests completing the set.
   - type: images
     images:
       - image: /uploads/estia/images (size 45).001.webp
