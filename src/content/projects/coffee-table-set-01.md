@@ -2,7 +2,7 @@
 title: Coffee table set 01
 category: Furniture
 featured: true
-order: 10
+order: 50
 cover: /uploads/coffee table set 01/images (size 45).008_2.webp
 model: ''
 modelAlt: ''
