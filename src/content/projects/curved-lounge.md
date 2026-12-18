@@ -2,7 +2,7 @@
 title: estia sofa
 category: Furniture
 featured: true
-order: 70
+order: 10
 cover: /uploads/estia/images (size 45).001.webp
 model: ''
 modelAlt: ''
