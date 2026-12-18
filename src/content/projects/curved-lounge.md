@@ -1,5 +1,5 @@
 ---
-title: Curved lounge
+title: estia sofa
 category: Furniture
 featured: true
 order: 70
