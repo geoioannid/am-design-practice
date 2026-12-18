@@ -28,4 +28,6 @@ blocks:
         caption: top view
       - image: /uploads/estia/images (size 45).003.webp
         caption: perspective view
+      - image: /uploads/estia/images (size 45).004.webp
+        caption: detailed view
 ---
