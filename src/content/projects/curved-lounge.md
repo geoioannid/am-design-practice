@@ -23,11 +23,11 @@ blocks:
   - type: images
     images:
       - image: /uploads/estia/images (size 45).001.webp
-        caption: top view
+        caption: top view_render
       - image: /uploads/estia/images (size 45).002.webp
-        caption: top view
+        caption: top view_render
       - image: /uploads/estia/images (size 45).003.webp
-        caption: perspective view
+        caption: perspective view_render
       - image: /uploads/estia/images (size 45).004.webp
-        caption: detailed view
+        caption: detailed view_render
 ---
